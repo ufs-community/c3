@@ -15,7 +15,9 @@ module cu_c3_driver_post
 !> \section arg_table_cu_c3_driver_post_run Argument Table
 !! \htmlinclude cu_c3_driver_post_run.html
 !!
-   subroutine cu_c3_driver_post_run (im, km, t, q, prevst, prevsq, cactiv, cactiv_m, conv_act, conv_act_m, dt, garea, raincv, maxupmf, refl_10cm, errmsg, errflg)
+   subroutine cu_c3_driver_post_run (im, km, t, q, prevst, prevsq, cactiv, cactiv_m, &
+                                     conv_act, conv_act_m, dt, garea, raincv, maxupmf, &
+                                     refl_10cm, errmsg, errflg)
 
       use ccpp_kinds, only: kind_phys
 
